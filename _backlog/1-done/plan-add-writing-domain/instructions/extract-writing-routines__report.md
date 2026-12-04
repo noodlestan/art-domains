@@ -10,14 +10,14 @@
 
 ### Changes
 
-| Goal                                                                                          | Outcome   | Evidence                                                                                          |
-| --------------------------------------------------------------------------------------------- | --------- | ------------------------------------------------------------------------------------------------- |
-| Move the three article routines into the domain                                               | `DONE`    | Created `$DOMAINS/writing/routines/draft-article.art`, `review-article.art`, `integrate-feedback.art` |
-| Convert to domain routine format (`Purpose`/`Inputs`/`Outputs`/`Procedure`)                    | `DONE`    | All three follow `read-message.art`: `## Uses`, `**Purpose:**`, `**Inputs:**`, `**Outputs:**`, `**Procedure:**` |
-| Replace the `$MANAGEMENT` reads with injected inputs                                          | `DONE`    | `grep -rn 'MANAGEMENT' $DOMAINS/writing/routines/` → no matches; guides arrive as `%templates`, `%annotation-taxonomy`, `%tone-of-voice`, `%comms` |
-| Align the head to `Structure: Article`                                                        | `DONE`    | Draft step 5.1 writes `**Purpose:**`, `**Description:**`, `**Titles:**`, `**Tags:**`, `**Status:** DRAFT` |
-| Set each routine's lifecycle status explicitly                                                | `DONE`    | Draft `DRAFT` (head), review `REVIEWED` (step 5.4), integrate `AUTHORED` (step 8.2)                |
-| Repoint the kit index and drop the source routines (management)                               | `DONE`    | `_ops/writing/index.md` Routines section now points at `$DOMAINS/writing/routines/`; `routines/` removed |
+| Goal                                                                        | Outcome | Evidence                                                                                                                                           |
+| --------------------------------------------------------------------------- | ------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Move the three article routines into the domain                             | `DONE`  | Created `$DOMAINS/writing/routines/draft-article.art`, `review-article.art`, `integrate-feedback.art`                                              |
+| Convert to domain routine format (`Purpose`/`Inputs`/`Outputs`/`Procedure`) | `DONE`  | All three follow `read-message.art`: `## Uses`, `**Purpose:**`, `**Inputs:**`, `**Outputs:**`, `**Procedure:**`                                    |
+| Replace the `$MANAGEMENT` reads with injected inputs                        | `DONE`  | `grep -rn 'MANAGEMENT' $DOMAINS/writing/routines/` → no matches; guides arrive as `%templates`, `%annotation-taxonomy`, `%tone-of-voice`, `%comms` |
+| Align the head to `Structure: Article`                                      | `DONE`  | Draft step 5.1 writes `**Purpose:**`, `**Description:**`, `**Titles:**`, `**Tags:**`, `**Status:** DRAFT`                                          |
+| Set each routine's lifecycle status explicitly                              | `DONE`  | Draft `DRAFT` (head), review `REVIEWED` (step 5.4), integrate `AUTHORED` (step 8.2)                                                                |
+| Repoint the kit index and drop the source routines (management)             | `DONE`  | `_ops/writing/index.md` Routines section now points at `$DOMAINS/writing/routines/`; `routines/` removed                                           |
 
 #### Files changed
 
@@ -29,10 +29,10 @@
 
 #### Commits
 
-| Repository                  | Commit    | Message                                                                            | Policy  |
-| --------------------------- | --------- | ---------------------------------------------------------------------------------- | ------- |
-| Workspace (this repo)       | `7991af1` | `migrate(domain-writing): Extract article routines from _ops/writing.`            | `NOPUSH` |
-| `checkouts/management`      | `a5ae869` | `migrate(management): Drop _ops/writing routines; point index at Domain: Writing.` | `NOPUSH` |
+| Repository             | Commit    | Message                                                                            | Policy   |
+| ---------------------- | --------- | ---------------------------------------------------------------------------------- | -------- |
+| Workspace (this repo)  | `7991af1` | `migrate(domain-writing): Extract article routines from _ops/writing.`             | `NOPUSH` |
+| `checkouts/management` | `a5ae869` | `migrate(management): Drop _ops/writing routines; point index at Domain: Writing.` | `NOPUSH` |
 
 Both commits were created and **not pushed**, per their `NOPUSH` policy. Workspace is `ahead 3`, management is `ahead 1` of `origin/main`.
 

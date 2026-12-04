@@ -8,10 +8,10 @@
 
 ## Path Variables
 
-| Variable     | Resolved Path                     | Purpose                                  |
-| ------------ | --------------------------------- | ---------------------------------------- |
-| `$WORKSPACE` | Current working directory         | Workspace root directory; hosts the domain source. |
-| `$MANAGEMENT`| `$WORKSPACE/checkouts/management` | Source kit and first registered repo.    |
+| Variable      | Resolved Path                     | Purpose                                            |
+| ------------- | --------------------------------- | -------------------------------------------------- |
+| `$WORKSPACE`  | Current working directory         | Workspace root directory; hosts the domain source. |
+| `$MANAGEMENT` | `$WORKSPACE/checkouts/management` | Source kit and first registered repo.              |
 
 ## Context
 
@@ -160,13 +160,13 @@ Agent-mode `writer` binds the `write-article` skill; its mandatory writing readi
 
 Domain: Messages is the reference domain — every resource kind here has a counterpart whose requirements and rules apply:
 
-| This plan                  | Counterpart in Domain: Messages |
-| -------------------------- | ------------------------------- |
-| Skill: Write Article       | Skill: Messaging                |
-| Commands (one per routine) | Commands (one per routine)      |
-| Routines                   | Routines                        |
-| Structure: Article         | Structure: Message Board        |
-| Type: Article Status       | Type: Message Type              |
+| This plan                  | Counterpart in Domain: Messages     |
+| -------------------------- | ----------------------------------- |
+| Skill: Write Article       | Skill: Messaging                    |
+| Commands (one per routine) | Commands (one per routine)          |
+| Routines                   | Routines                            |
+| Structure: Article         | Structure: Message Board            |
+| Type: Article Status       | Type: Message Type                  |
 | Templates and files        | None — presentation stays repo-side |
 
 Instructions that create a resource embed the matching example from its counterpart — routine against routine, structure against structure, type against type.

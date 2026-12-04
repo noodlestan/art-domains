@@ -25,11 +25,11 @@ This section describes how to report back to the delegator after completing the 
 
 ## Path Variables
 
-| Variable      | Resolved Path                     | Purpose                                    |
-| ------------- | --------------------------------- | ------------------------------------------ |
-| `$WORKSPACE`  | Current working directory         | Workspace root                             |
-| `$PROJECT`    | `$WORKSPACE/checkouts/art-domains` | Backlog hosting this plan                 |
-| `$MANAGEMENT` | `$WORKSPACE/checkouts/management` | First registered repo; `_guide.md` to edit |
+| Variable      | Resolved Path                      | Purpose                                    |
+| ------------- | ---------------------------------- | ------------------------------------------ |
+| `$WORKSPACE`  | Current working directory          | Workspace root                             |
+| `$PROJECT`    | `$WORKSPACE/checkouts/art-domains` | Backlog hosting this plan                  |
+| `$MANAGEMENT` | `$WORKSPACE/checkouts/management`  | First registered repo; `_guide.md` to edit |
 
 ## Working Agreements
 

@@ -25,12 +25,12 @@ This section describes how to report back to the delegator after completing the 
 
 ## Path Variables
 
-| Variable     | Resolved Path                | Purpose                              |
-| ------------ | ---------------------------- | ------------------------------------ |
-| `$WORKSPACE` | Current working directory    | Workspace root; repository for files |
-| `$PROJECT`   | `$WORKSPACE/checkouts/art-domains` | Backlog hosting this plan      |
-| `$SKILLS`    | `$WORKSPACE/.agents/skills`  | Agent modes and skills under change  |
-| `$DOMAINS`   | `$WORKSPACE/.agents/domains` | Routines invoked by the commands     |
+| Variable     | Resolved Path                      | Purpose                              |
+| ------------ | ---------------------------------- | ------------------------------------ |
+| `$WORKSPACE` | Current working directory          | Workspace root; repository for files |
+| `$PROJECT`   | `$WORKSPACE/checkouts/art-domains` | Backlog hosting this plan            |
+| `$SKILLS`    | `$WORKSPACE/.agents/skills`        | Agent modes and skills under change  |
+| `$DOMAINS`   | `$WORKSPACE/.agents/domains`       | Routines invoked by the commands     |
 
 ## Working Agreements
 

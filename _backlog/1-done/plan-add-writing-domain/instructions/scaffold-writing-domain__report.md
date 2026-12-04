@@ -10,11 +10,11 @@
 
 ### Changes
 
-| Goal (from the instruction `## Goals`)                                                                     | Outcome      | Evidence                                                                                                                                            |
-| ---------------------------------------------------------------------------------------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Add `domain.art` with the domain purpose and boundaries                                                    | Delivered    | `$DOMAINS/writing/domain.art` declares `## Domain: Writing` with Purpose, Description and five Boundaries, consistent with the spec `## Boundaries` |
-| Add the domain definitions                                                                                 | Delivered    | `$DOMAINS/writing/definitions/index.art` — five definitions, one section each, semantics preserved from the spec `## Definitions`                   |
-| Register `Domain: Writing` in the domains listing                                                          | Delivered    | `$DOMAINS/index.md` — `Writing — ./writing/index.md` row added to the `## Domains` table, matching the existing entries' format                     |
+| Goal (from the instruction `## Goals`)                  | Outcome   | Evidence                                                                                                                                            |
+| ------------------------------------------------------- | --------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Add `domain.art` with the domain purpose and boundaries | Delivered | `$DOMAINS/writing/domain.art` declares `## Domain: Writing` with Purpose, Description and five Boundaries, consistent with the spec `## Boundaries` |
+| Add the domain definitions                              | Delivered | `$DOMAINS/writing/definitions/index.art` — five definitions, one section each, semantics preserved from the spec `## Definitions`                   |
+| Register `Domain: Writing` in the domains listing       | Delivered | `$DOMAINS/index.md` — `Writing — ./writing/index.md` row added to the `## Domains` table, matching the existing entries' format                     |
 
 No structures, types, routines, skill, or index file were created — the iteration declares the domain scaffold and its definitions only.
 

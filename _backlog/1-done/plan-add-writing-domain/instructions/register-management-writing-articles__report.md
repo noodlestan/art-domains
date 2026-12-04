@@ -10,11 +10,11 @@
 
 ### Changes
 
-| Goal (from instruction)                                                                                              | Outcome                                                                                                  |
-| --------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
-| Register `$MANAGEMENT`'s `_ops/writing` kit in its `_guide.md` `## Writing Articles` section                          | Done — section added after `## Recommended Reading`, in the spec's section format block                   |
-| Prove the read routine resolves it                                                                                    | Done — Routine: Read Writing Articles Instructions returned 5 resources, `%missing` empty                |
-| Commit `register-management-writing-articles` (management), policy `NOPUSH`                                           | Done — commit `a7d8bf5` created in the management checkout, not pushed                                    |
+| Goal (from instruction)                                                                      | Outcome                                                                                   |
+| -------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| Register `$MANAGEMENT`'s `_ops/writing` kit in its `_guide.md` `## Writing Articles` section | Done — section added after `## Recommended Reading`, in the spec's section format block   |
+| Prove the read routine resolves it                                                           | Done — Routine: Read Writing Articles Instructions returned 5 resources, `%missing` empty |
+| Commit `register-management-writing-articles` (management), policy `NOPUSH`                  | Done — commit `a7d8bf5` created in the management checkout, not pushed                    |
 
 #### Files changed
 
@@ -29,13 +29,13 @@ No other files changed; `git status --porcelain` in the management checkout is c
 - Section `## Writing Articles` located.
 - `%writing-resources` — 5 entries, each classified and resolved against the guide's own location:
 
-| Resource                                          | Classification | Resolved |
-| ------------------------------------------------- | -------------- | -------- |
-| `./_ops/writing/index.md`                         | Kit            | ✔        |
-| `./_ops/writing/article-templates.md`             | Templates      | ✔        |
-| `./_ops/writing/annotation-taxonomy.md`           | Taxonomy       | ✔        |
-| `./_ops/writing/tone-of-voice.md`                 | Guide          | ✔        |
-| `./_ops/writing/noodlestan-comms.md`              | Guide          | ✔        |
+| Resource                                | Classification | Resolved |
+| --------------------------------------- | -------------- | -------- |
+| `./_ops/writing/index.md`               | Kit            | ✔        |
+| `./_ops/writing/article-templates.md`   | Templates      | ✔        |
+| `./_ops/writing/annotation-taxonomy.md` | Taxonomy       | ✔        |
+| `./_ops/writing/tone-of-voice.md`       | Guide          | ✔        |
+| `./_ops/writing/noodlestan-comms.md`    | Guide          | ✔        |
 
 - `%missing` — empty.
 

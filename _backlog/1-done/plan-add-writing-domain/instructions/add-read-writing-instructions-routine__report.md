@@ -10,8 +10,8 @@
 
 ### Changes
 
-| Goal (from instruction)                                                                                                 | Result                                                                                                     |
-| ----------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| Goal (from instruction)                                                                                                                                      | Result                                                                                                                                                       |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Resolve the current repo's writing resources in one place instead of assuming them: add the routine every `write-article` skill command calls before acting. | Done — `Routine: Read Writing Articles Instructions` created; returns `%writing-resources` and `%missing`, data only, no defaults, no hard-coded repo paths. |
 
 Verification evidence:
