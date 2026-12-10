@@ -15,13 +15,27 @@
   "author": "Noodlestan",
   "license": "MIT",
   "private": true,
-  "packageManager": "npm@10.2.3",
+  "packageManager": "npm@11.12.1",
+  "engines": {
+    "node": "^24.0.0",
+    "npm": "^11.12.1"
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "^24.0.0",
+      "onFail": "error"
+    },
+    "packageManager": {
+      "name": "npm",
+      "version": "^11.12.1",
+      "onFail": "error"
+    }
+  },
   "workspaces": [
     "cli/**"
   ],
-  "engines": {
-    "node": ">=22"
-  },
+  "prettier": "@noodlestan/prettier-config",
   "scripts": {
     "turbo": "turbo",
     "dev": "turbo run dev --ui tui",
@@ -44,6 +58,5 @@
     "prettier": "3.9.10",
     "turbo": "2.11.10",
     "typescript": "5.9.3"
-  },
-  "prettier": "@noodlestan/prettier-config"
+  }
 }
